@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Alan Gurrola Trujillo — Curriculum</title>
+  <meta name="description" content="Curriculum de Alan Gurrola — Sitio web de una sola página" />
+  <style>
+    :root{
+      --bg:#0f172a;        /* slate-900 */
+      --card:#111827;      /* gray-900 */
+      --muted:#94a3b8;     /* slate-400 */
+      --text:#e5e7eb;      /* gray-200 */
+      --brand:#38bdf8;     /* sky-400 */
+      --accent:#22c55e;    /* green-500 */
+      --shadow:0 20px 40px rgba(0,0,0,.35);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, "Apple Color Emoji","Segoe UI Emoji"}
+    a{color:var(--brand);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:40px auto;padding:0 20px}
+    header{
+      display:grid;grid-template-columns:160px 1fr;gap:28px;align-items:center;
+      background:linear-gradient(135deg,#0b1224,#0f1a39 55%, #0c2530);
+      padding:28px;border-radius:var(--radius);box-shadow:var(--shadow);
+    }
+    .avatar{width:140px;height:140px;border-radius:50%;object-fit:cover;border:4px solid rgba(255,255,255,.08);}
+    h1{margin:0;font-size:clamp(28px,4vw,44px);line-height:1.1}
+    .subtitle{color:var(--muted);margin-top:4px}
+
+    .grid{display:grid;grid-template-columns: 320px 1fr;gap:28px;margin-top:28px}
+    @media (max-width:880px){.grid{grid-template-columns: 1fr}}
+
+    .card{background:var(--card);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+    .section-title{font-size:18px;letter-spacing:.06em;color:#cbd5e1;margin:0 0 12px 0;text-transform:uppercase}
+    ul{padding-left:18px;margin:0}
+    li{margin:6px 0}
+
+    .tag{display:inline-block;background:rgba(56,189,248,.12);color:#bae6fd;border:1px solid rgba(56,189,248,.35);padding:6px 10px;border-radius:12px;margin:6px 6px 0 0;font-size:14px}
+
+    .timeline{display:grid;gap:16px}
+    .tl-item{padding:14px;border:1px solid rgba(148,163,184,.18);border-radius:14px}
+    .tl-item h4{margin:0 0 6px 0}
+    .small{color:var(--muted);font-size:14px}
+
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    @media (max-width:720px){.gallery{grid-template-columns:repeat(2,1fr)}}
+    .gallery img{width:100%;height:180px;object-fit:cover;border-radius:14px;border:1px solid rgba(148,163,184,.18)}
+
+    .video{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;border:1px solid rgba(148,163,184,.18)}
+    .video iframe, .video video{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+    footer{margin:26px 0;color:var(--muted);text-align:center}
+    .links a{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:1px solid rgba(148,163,184,.25);border-radius:12px;margin:6px}
+    .btn{display:inline-block;background:var(--brand);color:#002133;padding:10px 16px;border-radius:12px;font-weight:600}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- ENCABEZADO -->
+    <header>
+      <!-- Cambia esta imagen por tu foto -->
+      <img class="avatar" src="img/yo.png" alt="Foto de perfil" />
+      <div>
+        <h1>Alan Gurrola</h1>
+        <div class="subtitle">Universitario · Desarrollador Frontend en formación</div>
+        <div class="links" style="margin-top:10px">
+          <!-- 3+ enlaces requeridos -->
+          <a href="mailto:gurrroalaan771@gmail.com">📧 Correo</a>
+          <a href="https://github.com/tu-usuario" target="_blank" rel="noopener">🐙 GitHub</a>
+          <a href="https://www.linkedin.com/in/tu-usuario" target="_blank" rel="noopener">💼 LinkedIn</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <!-- COLUMNA IZQUIERDA -->
+      <aside class="card">
+        <h3 class="section-title">Contacto</h3>
+        <p class="small">📍 Durango, México</p>
+        <p class="small">📞 618-138-18-98</p>
+        <p class="small">✉️ gurrroalaan771@gmail.com</p>
+
+        <h3 class="section-title" style="margin-top:18px">Habilidades</h3>
+        <div>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">React</span>
+          <span class="tag">Trabajo en equipo</span>
+          <span class="tag">Scrum</span>
+        </div>
+
+        <h3 class="section-title" style="margin-top:18px">Educación</h3>
+        <p><strong>Estudiante</strong><br/>
+          Universidad Tecnológica de Durango, Dgo.
+        </p>
+
+        <h3 class="section-title" style="margin-top:18px">Descarga</h3>
+        <!-- Reemplaza href por tu PDF si lo tienes -->
+        <a class="btn" href="#" onclick="alert('Agrega aquí tu PDF de CV')">Descargar CV (PDF)</a>
+      </aside>
+
+      <!-- COLUMNA DERECHA -->
+      <main class="card">
+        <h3 class="section-title">Acerca de mí</h3>
+        <p>
+          Soy estudiante apasionado por la programación con interés en convertirme en desarrollador de software. Tengo experiencia con HTML, CSS y JavaScript, y estoy aprendiendo React para frontend. Me motiva mejorar cada día y colaborar en equipos para crear soluciones útiles.
+        </p>
+
+        <h3 class="section-title" style="margin-top:18px">Experiencia</h3>
+        <div class="timeline">
+          <div class="tl-item">
+            <h4>Atención a Clientes</h4>
+            <div class="small">2023 — Presente</div>
+            <p>Buen trato con usuarios, escucha activa y solución de problemas para beneficio de la empresa.</p>
+          </div>
+          <div class="tl-item">
+            <h4>Trabajo en Equipo</h4>
+            <div class="small">2022 — Presente</div>
+            <p>Aporto ideas, colaboro en la planeación y resolución de incidencias técnicas.</p>
+          </div>
+        </div>
+
+        <h3 class="section-title" style="margin-top:18px">Galería (mín. 3 imágenes)</h3>
+        <div class="gallery">
+          <!-- Sustituye por tus propias imágenes o proyectos -->
+          <img src="img/Captura de pantalla 2025-11-10 213256.png" alt="Proyecto 1" />
+          <img src="img/Captura de pantalla 2025-11-10 213134.png" alt="Proyecto 2" />
+          <img src="img/Captura de pantalla 2025-11-10 213134.png" alt="Proyecto 3" />
+        </div>
+
+        <h3 class="section-title" style="margin-top:18px">Video corto</h3>
+        <div class="video">
+          <!-- Opción A: YouTube -> reemplaza el iframe; Opción B: video MP4 local -->
+          <!-- <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Video corto" allowfullscreen></iframe> -->
+          <video controls>
+            <source src="https://www.youtube.com/watch?v=4MMVfu8K2nw"  />
+            Tu navegador no soporta el video.
+          </video>
+        </div>
+
+        <h3 class="section-title" style="margin-top:18px">Enlaces útiles (3+)</h3>
+        <p class="links">
+          <a href="https://alan-gurrola-portfolio.example" target="_blank" rel="noopener">🌐 Portafolio</a>
+          <a href="https://github.com/tu-usuario?tab=repositories" target="_blank" rel="noopener">Repositorios</a>
+          <a href="https://www.utd.edu.mx/" target="_blank" rel="noopener">Universidad</a>
+        </p>
+      </main>
+    </div>
+
+    <footer>
+      © <span id="y"></span> Alan Gurrola · Hecho con HTML + CSS.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
